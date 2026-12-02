@@ -1,6 +1,6 @@
 {
   "version": "208.12.0",
-  "tag": "v12.0.72-rc6t16",
+  "tag": "v12.0.77-rc6t16-windows-linux",
   "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
   "congelamento": null,
   "recibo_sha256": null,
@@ -27,27 +27,37 @@
       "tag": "v208.12.0-rc4t14"
     },
     "WINDOWS": {
-      "name": "Credenciamento-12-Windows-x64-rc5t7.exe",
-      "sha256": "087b64372421a97598596052217b10e4c423a46be98729a40b13de551af2ff24",
-      "bytes": 225090448,
-      "source_sha": "ce74efda77bde92457210daed61ee43f2b3f46f6",
-      "tag": "v208.12.0-rc5t7"
+      "name": "Credenciamento_12.0.75_x64-setup.exe",
+      "sha256": "2e64825acbe9e4bbca7e8c86677b7380a985e72540d1bc2ba7991a6d029e2a79",
+      "bytes": 306859856,
+      "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "tag": "v12.0.77-rc6t16-windows-linux"
+    },
+    "WINDOWS_ARM64": {
+      "name": "Credenciamento_12.0.77_arm64-setup.exe",
+      "sha256": "812e248b8ea155e87f8567217c8b2126a92d936d7327149916693963e5d4cb0a",
+      "bytes": 260004376,
+      "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "tag": "v12.0.77-rc6t16-windows-linux"
     },
     "LINUX_ARM_DEB": {
-      "name": "Credenciamento-12-Linux-arm64-rc5t7.deb",
-      "sha256": "692fe4e204a29822a8a7e6f7394a128ff428f59c86bfe25f6206395c9a913ed5",
-      "bytes": 12593306,
-      "source_sha": "ce74efda77bde92457210daed61ee43f2b3f46f6",
-      "tag": "v208.12.0-rc5t7"
+      "name": "Credenciamento_12.0.76_arm64.deb",
+      "sha256": "e490d815e0f787b680d4a8d2f905e9967d83edadb1712a1ce3090dcf14547ae7",
+      "bytes": 13265778,
+      "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "tag": "v12.0.77-rc6t16-windows-linux"
     },
     "LINUX_ARM_APPIMAGE": {
-      "name": "Credenciamento-12-Linux-arm64-rc5t7.AppImage",
-      "sha256": "c23a97f07870999a95c2833c9af3901bd4a4991182d9cf5f01f2572b05e82f1c",
-      "bytes": 89864712,
-      "source_sha": "ce74efda77bde92457210daed61ee43f2b3f46f6",
-      "tag": "v208.12.0-rc5t7"
+      "name": "Credenciamento_12.0.76_aarch64.AppImage",
+      "sha256": "ec4065d4e40b14203e937a13ae1c6c052177114d2a2628b216aff9ce46197281",
+      "bytes": 90462728,
+      "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "tag": "v12.0.77-rc6t16-windows-linux"
     }
   },
   "mac_version": "12.0.72",
+  "windows_version": "12.0.75",
+  "windows_arm64_version": "12.0.77",
+  "linux_arm_version": "12.0.76",
   "global_pass": false
 }
