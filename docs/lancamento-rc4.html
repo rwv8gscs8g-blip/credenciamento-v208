@@ -104,13 +104,6 @@
   if (grupo) { grupo.classList.add('arquitetura-atual'); const t = document.createElement('span'); t.className = 'seu-sistema'; t.textContent = 'Este computador'; grupo.prepend(t); }
  }
  // rc6t16: no Windows, indica o instalador da arquitetura (x64 ou ARM64) quando o navegador a informa.
- if (system === 'windows' && navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
-  navigator.userAgentData.getHighEntropyValues(['architecture']).then(function (v) {
-   const id = v && v.architecture === 'arm' ? 'windows-arm64' : v && v.architecture === 'x86' ? 'windows-x64' : null;
-   const grupo = id && document.getElementById(id);
-   if (grupo) { grupo.classList.add('arquitetura-atual'); const t = document.createElement('span'); t.className = 'seu-sistema'; t.textContent = 'Este computador'; grupo.prepend(t); }
-  }).catch(function () {});
- }
 })();
 // LIVRO 523: o GitHub Pages guarda a página por até 10 minutos. Os botões de download
 // seguem sempre o manifesto publicado, lido sem cache, para nunca apontar a versão anterior.
