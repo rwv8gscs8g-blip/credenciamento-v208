@@ -1,16 +1,16 @@
 {
   "version": "208.12.0",
-  "tag": "v12.0.46-rc6t3",
-  "source_sha": "caca656abccc5af06e95f01fbd0dc0c741225e27",
+  "tag": "v12.0.72-rc6t16",
+  "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
   "congelamento": null,
   "recibo_sha256": null,
   "assets": {
     "MAC": {
-      "name": "Credenciamento-Mac-12.0.46.dmg",
-      "sha256": "24c769f51d598aa8f898dc43f5afe797ccfcb8aacbabc6fb837df12498725856",
-      "bytes": 13224761,
-      "source_sha": "caca656abccc5af06e95f01fbd0dc0c741225e27",
-      "tag": "v12.0.46-rc6t3"
+      "name": "Credenciamento-Mac-12.0.72.dmg",
+      "sha256": "c320cf90210c6b640f9f936d0b8f6cc434a3d8ef1898e176e6890e0075265810",
+      "bytes": 13307208,
+      "source_sha": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "tag": "v12.0.72-rc6t16"
     },
     "LINUX_DEB": {
       "name": "Credenciamento-12-Linux-amd64-rc4t14.deb",
@@ -48,6 +48,6 @@
       "tag": "v208.12.0-rc5t7"
     }
   },
-  "mac_version": "12.0.46",
+  "mac_version": "12.0.72",
   "global_pass": false
 }
