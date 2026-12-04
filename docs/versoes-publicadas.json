@@ -1,0 +1,649 @@
+{
+  "schema": "versoes-publicadas/1",
+  "fontes": [
+    "publicacao-12.0.72/PACOTE.json",
+    "publicacao-12.0.72/windows-linux-release/PACOTE.json",
+    "publicacao-e-prova-impressa-20261128/PACOTE.json",
+    "clone do site, docs/rc5-manifesto.json e histórico (somente leitura)",
+    "publicacao-fix11-loja-r8 (pacotes, provas e preparo)"
+  ],
+  "versoes": [
+    {
+      "plataforma": "linux-aarch64",
+      "sistema": "linux",
+      "arquitetura": "aarch64",
+      "versao": "12.0.93",
+      "build": "rc6t25lnx2",
+      "fonte_produto": "cce977f11237661b78b8a75d9e88379608aa52bf",
+      "commit_reserva": "3bf1812a6208a643b0efbf118f62485b7eabeeab",
+      "fonte_registrada_reserva": "cce977f11237661b78b8a75d9e88379608aa52bf",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.93-Linux-ARM.deb",
+          "bytes": 14807108,
+          "sha256": "53d7b9650289e1475d4ad34bb358af43a0dc1085eaeb4194d3980daffdb2c835",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/Credenciamento-12.0.93-Linux-ARM.deb"
+        },
+        {
+          "nome": "Credenciamento-12.0.93-Linux-ARM.AppImage",
+          "bytes": 91843080,
+          "sha256": "9d2001b50a1195217dc790e837407440335022a48adfe6d8892cae14c8226efa",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/Credenciamento-12.0.93-Linux-ARM.AppImage"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo. Bateria 0: 40/40. Prova com o .deb instalado; o AppImage é da mesma compilação, sem prova de instalação."
+      },
+      "limites": [
+        "Quem tem a 12.0.76 instala esta versão à mão uma vez; a atualização automática começa nesta versão.",
+        "Quem tem o pacote 208.12.0 (rc5t7) precisa confirmar no apt a volta para um número menor; caso não testado.",
+        "Provas feitas com o .deb; o AppImage não teve prova de instalação nem de uso.",
+        "Posição das janelas no Wayland e aviso de Portal/Ajuda sem rede ainda sem prova física.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
+      ],
+      "publicada_em": "2026-12-04T13:52:28Z",
+      "situacao": "atual",
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
+      "atualizacao_automatica": true
+    },
+    {
+      "plataforma": "darwin-aarch64",
+      "sistema": "darwin",
+      "arquitetura": "aarch64",
+      "versao": "12.0.89",
+      "build": "rc6t25",
+      "fonte_produto": "5e15d26dbfd7ae56312f3a805ef7d0d6f3e73ae2",
+      "commit_reserva": "13d84395c0f99e32114ef86c468479480e23f5e0",
+      "fonte_registrada_reserva": "5e15d26dbfd7ae56312f3a805ef7d0d6f3e73ae2",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.89-Mac-ARM.dmg",
+          "bytes": 14118296,
+          "sha256": "1983f19b22ad1365b424cce742bf19ffd41a5e827925f7dfedd605968adc4cc1",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/Credenciamento-12.0.89-Mac-ARM.dmg"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo. Bateria 0: 40/40. Executada pelo app assinado e notarizado."
+      },
+      "limites": [
+        "Só Mac Apple Silicon, macOS 11 ou posterior.",
+        "Quem tem a 12.0.72 instala esta versão à mão uma vez; a atualização automática começa nesta versão.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "Sem detecção específica de iCloud em Documentos.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
+      ],
+      "publicada_em": "2026-12-04T13:52:28Z",
+      "situacao": "atual",
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
+      "atualizacao_automatica": true
+    },
+    {
+      "plataforma": "windows-aarch64",
+      "sistema": "windows",
+      "arquitetura": "aarch64",
+      "versao": "12.0.91",
+      "build": "rc6t25w",
+      "fonte_produto": "5e15d26dbfd7ae56312f3a805ef7d0d6f3e73ae2",
+      "commit_reserva": "11f616920aec2ea935e9385bdf28b3d7b902ef2d",
+      "fonte_registrada_reserva": "13d84395c0f99e32114ef86c468479480e23f5e0",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.91-Windows-ARM.exe",
+          "bytes": 261271222,
+          "sha256": "62acdd48162bbbbf042f04a5dbef3bee2cc82376b4f6ab500cdb317d0981d84a",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/Credenciamento-12.0.91-Windows-ARM.exe"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo. Bateria 0: 40/40."
+      },
+      "limites": [
+        "Instalador sem assinatura de código: o Windows pode mostrar o aviso do SmartScreen.",
+        "Quem tem a 12.0.77 instala esta versão à mão uma vez; a atualização automática começa nesta versão.",
+        "O instalador traz o WebView2 offline na versão x86; o Windows 11 ARM já inclui o WebView2.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "Bases novas em Documentos\\Credenciamento\\Bases; as antigas abrem onde estão (Trazer para Documentos ainda não existe).",
+        "Disposição das janelas ainda sem conferência em telas baixas ou estreitas e nas escalas de exibição do Windows.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
+      ],
+      "publicada_em": "2026-12-04T13:52:28Z",
+      "situacao": "atual",
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
+      "atualizacao_automatica": true
+    },
+    {
+      "plataforma": "windows-x86_64",
+      "sistema": "windows",
+      "arquitetura": "x86_64",
+      "versao": "12.0.91",
+      "build": "rc6t25w",
+      "fonte_produto": "5e15d26dbfd7ae56312f3a805ef7d0d6f3e73ae2",
+      "commit_reserva": "11f616920aec2ea935e9385bdf28b3d7b902ef2d",
+      "fonte_registrada_reserva": "13d84395c0f99e32114ef86c468479480e23f5e0",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.91-Windows-INTEL.exe",
+          "bytes": 308438972,
+          "sha256": "bbaaae2792b7edc94cbee07f869f051cffcd396ea5da61d0fa1cc8b6865abd02",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/Credenciamento-12.0.91-Windows-INTEL.exe"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo. Bateria 0: 40/40. Central executada pelo binário x64 sob emulação no Windows 11 ARM; sem execução nativa em Intel/AMD."
+      },
+      "limites": [
+        "Instalador sem assinatura de código: o Windows pode mostrar o aviso do SmartScreen.",
+        "Executado só sob emulação x64 num Windows 11 ARM (máquina virtual); sem execução num computador Intel ou AMD.",
+        "Quem tem a 12.0.75 instala esta versão à mão uma vez; a atualização automática começa nesta versão.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "Bases novas em Documentos\\Credenciamento\\Bases; as antigas abrem onde estão (Trazer para Documentos ainda não existe).",
+        "Disposição das janelas ainda sem conferência em telas baixas ou estreitas e nas escalas de exibição do Windows.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
+      ],
+      "publicada_em": "2026-12-04T13:52:28Z",
+      "situacao": "atual",
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
+      "atualizacao_automatica": true
+    },
+    {
+      "plataforma": "windows-x86_64",
+      "sistema": "windows",
+      "arquitetura": "x86_64",
+      "versao": "12.0.75",
+      "build": "rc6t16w64",
+      "fonte_produto": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "commit_reserva": "5a2fd1d6f329f24bf12ebb5303c14575b0241d6d",
+      "fonte_registrada_reserva": "090696419e7060bd8246f622e5930100e90fb071",
+      "publicada_em": "2026-12-02T09:33:28Z",
+      "arquivos": [
+        {
+          "nome": "Credenciamento_12.0.75_x64-setup.exe",
+          "bytes": 306859856,
+          "sha256": "2e64825acbe9e4bbca7e8c86677b7380a985e72540d1bc2ba7991a6d029e2a79",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/Credenciamento_12.0.75_x64-setup.exe"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo. Central executada pelo binário x64 sob emulação no Windows 11 ARM; sem execução nativa em Intel/AMD."
+      },
+      "situacao": "anterior",
+      "limites": [
+        "O acervo gabaritos-fichas não acompanha os pacotes. A modalidade de gabaritos originais da Central não está pronta para uso numa instalação limpa.",
+        "Na Central aparece “Conferir o cena”; em alguns passos de digitação da Bateria 0 aparece “Já está correto”.",
+        "O termo de recuperação usa o gerador anterior; o termo de ciência tem espaçamento e paginação a conferir; a visualização da avaliação abre PDF. O inventário campo a campo, a navegação do resumo de OS e a varredura integral dos campos obrigatórios seguem pendentes.",
+        "Os ajustes para telas estreitas e escalas de tela 2x e 3x seguem pendentes.",
+        "Não há aprovação integral das regras, dos formulários ou da impressão física de ponta a ponta. Use uma base de treinamento com dados fictícios."
+      ],
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/LEIA-PRIMEIRO-WINDOWS-LINUX-rc6t16.md",
+      "atualizacao_automatica": false
+    },
+    {
+      "plataforma": "windows-aarch64",
+      "sistema": "windows",
+      "arquitetura": "aarch64",
+      "versao": "12.0.77",
+      "build": "rc6t16wa64",
+      "fonte_produto": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "commit_reserva": "36d9fd4c0b4146e11b3723940cc3b072cb9d9ebc",
+      "fonte_registrada_reserva": "206aa1a942951e82e444b84f290f5f4297da5f19",
+      "publicada_em": "2026-12-02T09:33:28Z",
+      "arquivos": [
+        {
+          "nome": "Credenciamento_12.0.77_arm64-setup.exe",
+          "bytes": 260004376,
+          "sha256": "812e248b8ea155e87f8567217c8b2126a92d936d7327149916693963e5d4cb0a",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/Credenciamento_12.0.77_arm64-setup.exe"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo."
+      },
+      "situacao": "anterior",
+      "limites": [
+        "O acervo gabaritos-fichas não acompanha os pacotes. A modalidade de gabaritos originais da Central não está pronta para uso numa instalação limpa.",
+        "Na Central aparece “Conferir o cena”; em alguns passos de digitação da Bateria 0 aparece “Já está correto”.",
+        "O termo de recuperação usa o gerador anterior; o termo de ciência tem espaçamento e paginação a conferir; a visualização da avaliação abre PDF. O inventário campo a campo, a navegação do resumo de OS e a varredura integral dos campos obrigatórios seguem pendentes.",
+        "Os ajustes para telas estreitas e escalas de tela 2x e 3x seguem pendentes.",
+        "Não há aprovação integral das regras, dos formulários ou da impressão física de ponta a ponta. Use uma base de treinamento com dados fictícios.",
+        "O instalador traz WebView2 offline x86. O Windows 11 ARM já inclui o WebView2; isso só importa se ele estiver ausente."
+      ],
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/LEIA-PRIMEIRO-WINDOWS-LINUX-rc6t16.md",
+      "atualizacao_automatica": false
+    },
+    {
+      "plataforma": "darwin-aarch64",
+      "sistema": "darwin",
+      "arquitetura": "aarch64",
+      "versao": "12.0.72",
+      "build": "rc6t16",
+      "fonte_produto": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "commit_reserva": "c2dad6706fdb0a093472bbff00d2c29776bf4d02",
+      "fonte_registrada_reserva": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "publicada_em": "2026-12-02T03:28:49Z",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-Mac-12.0.72.dmg",
+          "bytes": 13307208,
+          "sha256": "c320cf90210c6b640f9f936d0b8f6cc434a3d8ef1898e176e6890e0075265810",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.72-rc6t16/Credenciamento-Mac-12.0.72.dmg"
+        }
+      ],
+      "central": {
+        "IGUAL": null,
+        "DIVERGE": null,
+        "nao_testados": null,
+        "nota": "Recibo completo não informado; teste humano registrado no LIVRO 583."
+      },
+      "situacao": "anterior",
+      "limites": [
+        "O acervo gabaritos-fichas não acompanha os pacotes. A modalidade de gabaritos originais da Central não está pronta para uso numa instalação limpa.",
+        "Na Central aparece “Conferir o cena”; em alguns passos de digitação da Bateria 0 aparece “Já está correto”.",
+        "O termo de recuperação usa o gerador anterior; o termo de ciência tem espaçamento e paginação a conferir; a visualização da avaliação abre PDF. O inventário campo a campo, a navegação do resumo de OS e a varredura integral dos campos obrigatórios seguem pendentes.",
+        "Os ajustes para telas estreitas e escalas de tela 2x e 3x seguem pendentes.",
+        "Não há aprovação integral das regras, dos formulários ou da impressão física de ponta a ponta. Use uma base de treinamento com dados fictícios."
+      ],
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.72-rc6t16/LEIA-PRIMEIRO-12.0.72.md",
+      "atualizacao_automatica": false
+    },
+    {
+      "plataforma": "linux-aarch64",
+      "sistema": "linux",
+      "arquitetura": "aarch64",
+      "versao": "12.0.76",
+      "build": "rc6t16lnx2",
+      "fonte_produto": "b031e87df9c99058917993d36c8519c6cc26a6b7",
+      "commit_reserva": "206aa1a942951e82e444b84f290f5f4297da5f19",
+      "fonte_registrada_reserva": "5a2fd1d6f329f24bf12ebb5303c14575b0241d6d",
+      "publicada_em": "2026-12-02T09:33:28Z",
+      "arquivos": [
+        {
+          "nome": "Credenciamento_12.0.76_arm64.deb",
+          "bytes": 13265778,
+          "sha256": "e490d815e0f787b680d4a8d2f905e9967d83edadb1712a1ce3090dcf14547ae7",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/Credenciamento_12.0.76_arm64.deb"
+        },
+        {
+          "nome": "Credenciamento_12.0.76_aarch64.AppImage",
+          "bytes": 90462728,
+          "sha256": "ec4065d4e40b14203e937a13ae1c6c052177114d2a2628b216aff9ce46197281",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/Credenciamento_12.0.76_aarch64.AppImage"
+        }
+      ],
+      "central": {
+        "IGUAL": 47,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "C00 é o controle negativo. No AppImage Linux, recibo da mesma compilação executada como deb; não é prova de instalação AppImage."
+      },
+      "situacao": "anterior",
+      "limites": [
+        "O acervo gabaritos-fichas não acompanha os pacotes. A modalidade de gabaritos originais da Central não está pronta para uso numa instalação limpa.",
+        "Na Central aparece “Conferir o cena”; em alguns passos de digitação da Bateria 0 aparece “Já está correto”.",
+        "O termo de recuperação usa o gerador anterior; o termo de ciência tem espaçamento e paginação a conferir; a visualização da avaliação abre PDF. O inventário campo a campo, a navegação do resumo de OS e a varredura integral dos campos obrigatórios seguem pendentes.",
+        "Os ajustes para telas estreitas e escalas de tela 2x e 3x seguem pendentes.",
+        "Não há aprovação integral das regras, dos formulários ou da impressão física de ponta a ponta. Use uma base de treinamento com dados fictícios."
+      ],
+      "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.77-rc6t16-windows-linux/LEIA-PRIMEIRO-WINDOWS-LINUX-rc6t16.md",
+      "atualizacao_automatica": false
+    },
+    {
+      "plataforma": "linux-x86_64",
+      "sistema": "linux",
+      "arquitetura": "x86_64",
+      "versao": "208.12.0",
+      "build": "rc4t14",
+      "fonte_produto": "8680a8a1d4e435574f25dda0d2810f54d8a6183c",
+      "commit_reserva": null,
+      "publicada_em": "2026-11-15T01:19:00-03:00",
+      "precisao_data": "minuto, histórico publicado",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12-Linux-amd64-rc4t14.deb",
+          "bytes": 13375062,
+          "sha256": "f5c3123ad46167505069b90e3da3e7a93a6d2a649e8701373b5cbddb3c869cf2",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v208.12.0-rc4t14/Credenciamento-12-Linux-amd64-rc4t14.deb"
+        },
+        {
+          "nome": "Credenciamento-12-Linux-amd64-rc4t14.AppImage",
+          "bytes": 90831352,
+          "sha256": "1eb2894041d3e36f083a8857ff030e8e5b2edf6233cd7c01d499c78fbb7c41bd",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v208.12.0-rc4t14/Credenciamento-12-Linux-amd64-rc4t14.AppImage"
+        }
+      ],
+      "central": {
+        "IGUAL": null,
+        "DIVERGE": null,
+        "nao_testados": null,
+        "nota": "Recibo completo não informado nesta migração."
+      },
+      "situacao": "atual",
+      "nota": "Legado anterior ao contador; conserva 208.12.0 e rc4t14. Não atribuir um 12.0.N retroativamente.",
+      "limites": [
+        "Pacote anterior rc4t14, sem as mudanças da família atual; não há compilação nova para Linux Intel/AMD.",
+        "Não há aprovação integral das regras, dos formulários ou da impressão física de ponta a ponta. Use uma base de treinamento com dados fictícios."
+      ],
+      "atualizacao_automatica": false
+    },
+    {
+      "plataforma": "darwin-aarch64",
+      "sistema": "darwin",
+      "arquitetura": "aarch64",
+      "versao": "12.0.46",
+      "build": "rc6t3",
+      "fonte_produto": "caca656abccc5af06e95f01fbd0dc0c741225e27",
+      "commit_reserva": "7eaf7ac67b5fb7d02e35405f78791c8f698373a9",
+      "publicada_em": "2026-11-28T15:08:18Z",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-Mac-12.0.46.dmg",
+          "bytes": 13224761,
+          "sha256": "24c769f51d598aa8f898dc43f5afe797ccfcb8aacbabc6fb837df12498725856",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.46-rc6t3/Credenciamento-Mac-12.0.46.dmg"
+        }
+      ],
+      "central": {
+        "IGUAL": null,
+        "DIVERGE": null,
+        "nao_testados": null,
+        "nota": "Recibo completo não informado nesta migração."
+      },
+      "situacao": "anterior",
+      "atualizacao_automatica": false
+    }
+  ],
+  "nao_publicados": [
+    {
+      "versao": "12.0.42",
+      "build": "rc6t1",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.43",
+      "build": "rc6t1e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.44",
+      "build": "rc6t2",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.45",
+      "build": "rc6t2e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.47",
+      "build": "rc6t3e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.48",
+      "build": "rc6t4e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.49",
+      "build": "rc6t4",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.50",
+      "build": "rc6t4e2eb",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.51",
+      "build": "rc6t5",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.52",
+      "build": "rc6t5e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.53",
+      "build": "rc6t6",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.54",
+      "build": "rc6t6e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.55",
+      "build": "rc6t7",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.56",
+      "build": "rc6t7e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.57",
+      "build": "rc6t8",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.58",
+      "build": "rc6t8e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.59",
+      "build": "rc6t9",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.60",
+      "build": "rc6t9e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.61",
+      "build": "rc6t10",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.62",
+      "build": "rc6t10e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.63",
+      "build": "rc6t11",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.64",
+      "build": "rc6t11e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.65",
+      "build": "rc6t12",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.66",
+      "build": "rc6t12e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.67",
+      "build": "rc6t13",
+      "sistema": "macos",
+      "motivo": "Compilação falhou por código morto em base.rs."
+    },
+    {
+      "versao": "12.0.68",
+      "build": "rc6t14",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.69",
+      "build": "rc6t14e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.70",
+      "build": "rc6t15",
+      "sistema": "macos",
+      "motivo": "Candidata interna sem publicação no site."
+    },
+    {
+      "versao": "12.0.71",
+      "build": "rc6t15e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.73",
+      "build": "rc6t16e2e",
+      "sistema": "macos",
+      "motivo": "Cópia de instrumentação do robô; nunca publicada."
+    },
+    {
+      "versao": "12.0.74",
+      "build": "rc6t16lnx",
+      "sistema": "linux",
+      "motivo": "Linux compilado da fonte sem os arquivos de versão da reserva."
+    },
+    {
+      "versao": "12.0.78",
+      "build": "rc6t17",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.79",
+      "build": "rc6t17e2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.80",
+      "build": "rc6t19",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.81",
+      "build": "rc6t19e2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.82",
+      "build": "rc6t21",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.83",
+      "build": "rc6t21e2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.84",
+      "build": "rc6t22w",
+      "sistema": "windows",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    },
+    {
+      "versao": "12.0.85",
+      "build": "rc6t23",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.86",
+      "build": "rc6t23e2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.87",
+      "build": "rc6t24w",
+      "sistema": "windows",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    },
+    {
+      "versao": "12.0.88",
+      "build": "rc6t24lnx",
+      "sistema": "linux",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    },
+    {
+      "versao": "12.0.90",
+      "build": "rc6t25e2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.92",
+      "build": "rc6t25lnx",
+      "sistema": "linux",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    }
+  ],
+  "limite_historico": "Registro mínimo: publicações com número 12.0.N e Linux x64 atual. Publicações legadas rc4/rc5 anteriores permanecem no histórico legado; metadados ausentes não foram inventados.",
+  "loja_windows": {
+    "id": "",
+    "situacao": "em_breve"
+  }
+}
