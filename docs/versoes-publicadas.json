@@ -9,6 +9,45 @@
   ],
   "versoes": [
     {
+      "plataforma": "darwin-aarch64",
+      "sistema": "darwin",
+      "arquitetura": "aarch64",
+      "versao": "12.0.106",
+      "build": "rc6t26f",
+      "fonte_produto": "3eac394096fa2d9510cb19c7d3b76f40376fe8cd",
+      "commit_reserva": "3eac394096fa2d9510cb19c7d3b76f40376fe8cd",
+      "fonte_registrada_reserva": "3eac394096fa2d9510cb19c7d3b76f40376fe8cd",
+      "arquivos": [
+        {
+          "bytes": 14122538,
+          "sha256": "a3cf4f0ae8e7645ac47b70af1e2293a015fdf0044e94e5b4a43333fa559d9cf1",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.106-rc6t26/Credenciamento-12.0.106-Mac-ARM.dmg",
+          "nome": "Credenciamento-12.0.106-Mac-ARM.dmg"
+        }
+      ],
+      "central": {
+        "IGUAL": 40,
+        "DIVERGE": 0,
+        "nao_testados": 48,
+        "nota": "Bateria 0: seis ensaios de40/40, quatro modos normais e Rápida/Pessoa com atraso12s. Central completa adicional ainda em conferência."
+      },
+      "limites": [
+        "Mac Apple Silicon; macOS11 ou posterior.",
+        "Disponibilização macOS para testar a atualização automática89→106; Windows e Linux da mesma fonte continuam em compilação e validação.",
+        "Antes de atualizar da12.0.89, feche a base em Menu → Sair → Salvar e fechar.",
+        "Backups: recuperação com apoio técnico e Termo; não há botão de restauração nesta versão.",
+        "Telefones seguem o formato numérico da V12; texto legado com letras pode impedir edição.",
+        "Não há PASS global da suíte Rust; os resultados históricos e escopos das provas estão registrados no dossiê do lançamento.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "Sem detecção específica de iCloud em Documentos.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
+      ],
+      "publicada_em": "2026-12-07T17:20:18Z",
+      "situacao": "atual",
+      "atualizacao_automatica": true
+    },
+    {
       "plataforma": "linux-aarch64",
       "sistema": "linux",
       "arquitetura": "aarch64",
@@ -83,7 +122,7 @@
         "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
       ],
       "publicada_em": "2026-12-04T13:52:28Z",
-      "situacao": "atual",
+      "situacao": "anterior",
       "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
       "atualizacao_automatica": true
     },
@@ -637,6 +676,96 @@
     {
       "versao": "12.0.92",
       "build": "rc6t25lnx",
+      "sistema": "linux",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    },
+    {
+      "versao": "12.0.94",
+      "build": "rc6t26",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.95",
+      "build": "rc6t26e2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.96",
+      "build": "rc6t26b",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.97",
+      "build": "rc6t26be2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.98",
+      "build": "rc6t26c",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.99",
+      "build": "rc6t26ce2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.100",
+      "build": "rc6t26d",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.101",
+      "build": "rc6t26de2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.102",
+      "build": "rc6t26w",
+      "sistema": "windows",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.103",
+      "build": "rc6t26lnx",
+      "sistema": "linux",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.104",
+      "build": "rc6t26e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.105",
+      "build": "rc6t26ee2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.107",
+      "build": "rc6t26fe2e",
+      "sistema": "macos",
+      "motivo": "Reserva sem publicação registrada; compilação usada, não publicada."
+    },
+    {
+      "versao": "12.0.108",
+      "build": "rc6t26ufw",
+      "sistema": "windows",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    },
+    {
+      "versao": "12.0.109",
+      "build": "rc6t26uflnx",
       "sistema": "linux",
       "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
     }
