@@ -1,7 +1,7 @@
 {
-  "version": "12.0.93",
-  "notes": "Bateria 0 revista nos quatro modos, Bases do Windows em Documentos, nomes de arquivo por sistema e processador e atualização automática a partir desta versão.",
-  "pub_date": "2026-12-04T07:46:01-03:00",
-  "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/Credenciamento-12.0.93-Linux-ARM.deb",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMFl0S0VEWUwzaTdERUNIR0R1dWc5UGNUSWlMd1lrV2JJSHNBamtabkJUYzZWVFk1OWdNZk8yd1pkaUVJczY3a1g1OUJhNnY2cDZ3VjhOL1ljTzhHTkltOElMWDhQSGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgxMTM4CWZpbGU6Q3JlZGVuY2lhbWVudG8tMTIuMC45My1MaW51eC1BUk0uZGViCXZlcnNpb246MTIuMC45MwpFQmEzK0VDZ3FPOUwyNjVkb1BoK0ZnT3lsSTJsRGR5YU1hMXk0YmNEblFyM3VMY0I1bVR4YlVzRWx0bSsxTE41NGxwbG5UV2ttWkFpVWY0a2lvMnVCdz09Cg=="
+  "version": "12.0.110",
+  "notes": "Windows 12.0.111 e Linux DEB 12.0.110 disponíveis. Novo AppImage não oferecido. Mac 12.0.106 preservado. Antes de atualizar, feche a base em Menu → Sair → Salvar e fechar. Bateria 0 e Central completa conferidas nos pacotes oferecidos. NÃO INICIAR FICHAS. Consulte os limites no site.",
+  "pub_date": "2026-12-14T01:23:08Z",
+  "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.111-rc6t26/Credenciamento-12.0.110-Linux-ARM.deb",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMFl0S0VEWUwzaTRyQW91dE9mQk44UzFUOVFLTEtlcUsvdGU3Ky9LMEdMMDFjMlBzT3RtMFhOOGNQWnFSeDFRa0p0VWlKMkFabG1jelhQWlE3RlFDTlVENlB4cHk0NGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk1NzEyCWZpbGU6Q3JlZGVuY2lhbWVudG8tMTIuMC4xMTAtTGludXgtQVJNLmRlYgl2ZXJzaW9uOjEyLjAuMTEwCjExalhrNVlJUmNOT3FhM05ZRk52dHg3a2R0RDlFSEdVdVl5N0pIekxuL254ZUtKMTBGcy9HOE1ucXBXYnNRR2k0WmlNN0dLM3paTWlkMFdCMTQ0U0NnPT0K"
 }

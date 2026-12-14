@@ -1,6 +1,6 @@
 {
   "version": "12.0.106",
-  "notes": "Mac12.0.106 disponível para o teste de atualização. Antes de atualizar da12.0.89, feche a base em Menu → Sair → Salvar e fechar. Corrige o preparo B0, Detalhes e UF na edição. Windows/Linux novos seguem em validação.",
+  "notes": "Mac 12.0.106 disponível. Antes de atualizar da 12.0.89, feche a base em Menu → Sair → Salvar e fechar. Corrige o preparo B0, Detalhes e UF na edição. Windows 12.0.111 e Linux DEB 12.0.110 disponíveis. AppImage novo não oferecido nesta publicação.",
   "pub_date": "2026-12-07T17:20:18Z",
   "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.106-rc6t26/Credenciamento-12.0.106-Mac-ARM.app.tar.gz",
   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMFl0S0VEWUwzaS9uT2V0TXdSaG42aUhBdUxWSnlKbllSTklpcnJjdE5aUnlacWFZc3d2cWdGZGU5K21OcFBKVFdOeW5IMW9hQmdOUStmeEwxNk9rQ3dwQVE2VVBWRHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYyNzk0CWZpbGU6Q3JlZGVuY2lhbWVudG8tMTIuMC4xMDYtTWFjLUFSTS5hcHAudGFyLmd6CXZlcnNpb246MTIuMC4xMDYKemNvTkEwRWVqRkF5OXRLTS9MdFE5bmQvRlVTWmZYemtQd2pvbGpGeEZ6UFp6VWRJYkVmYUJyWjZyS2pHT1BpYXZLVGRETmd3V29iQXlOeWhITGIwQ0E9PQo="

@@ -9,6 +9,143 @@
   ],
   "versoes": [
     {
+      "plataforma": "windows-x86_64",
+      "sistema": "windows",
+      "arquitetura": "x86_64",
+      "versao": "12.0.111",
+      "build": "rc6t26loginw",
+      "fonte_produto": "cc6f502e01dee5d4117980a4001bc94522e52ec4",
+      "commit_reserva": "4af1eaad265acf779ddfa727b451c2cc19bdc21d",
+      "fonte_registrada_reserva": "cc6f502e01dee5d4117980a4001bc94522e52ec4",
+      "commit_fontes_reservadas": "4af1eaad265acf779ddfa727b451c2cc19bdc21d",
+      "source_pin": "d13add5be6fae3d229bf089355ecde24307a3cc08e16175d891347a6375b9886",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.111-Windows-INTEL.exe",
+          "bytes": 308394945,
+          "sha256": "edb7446550410c74a875e5b079ca8a9d395813712947d66935fb32b70fb18b89",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.111-rc6t26/Credenciamento-12.0.111-Windows-INTEL.exe"
+        }
+      ],
+      "central": {
+        "IGUAL": 87,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "88 artigos conferidos: B0 40/40, PZ-0 e C00–C46; C00 DIVERGE é o controle negativo esperado. Mesma base fictícia residente, com PDF, login frio e 10 backups. Publicação sem homologação global. NÃO INICIAR FICHAS. A modalidade Gabaritos originais (Fichas) está indisponível nestes pacotes."
+      },
+      "limites": [
+        "Instalador sem assinatura de código: o Windows pode mostrar o aviso do SmartScreen.",
+        "Executado sob emulação x64 num Windows 11 ARM; sem execução nativa em Intel/AMD.",
+        "Versões sem atualizador exigem instalação manual inicial; o canal automático existe desde 12.0.91 no Windows.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "No Windows, a pasta sugerida para bases novas fica nos dados locais do aplicativo, em Bases; outra pasta local pode ser informada. Bases anteriores continuam onde estão; Trazer para Documentos ainda não existe.",
+        "Disposição das janelas ainda sem conferência em telas baixas ou estreitas e nas escalas de exibição do Windows.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "NÃO INICIAR FICHAS. O acervo da modalidade Gabaritos originais (Fichas) não acompanha estes pacotes. Iniciá-la salva e fecha a base, mas deixa a Central e a saída normal do aplicativo retidas nesta execução.",
+        "Antes de atualizar, feche a base em Menu → Sair → Salvar e fechar.",
+        "Backups: recuperação com apoio técnico e Termo; não há botão de restauração nesta versão.",
+        "Telefones seguem o formato numérico da V12; texto legado com letras pode impedir edição.",
+        "Não há PASS global da suíte Rust: histórico R3 com 39 falhas de biblioteca,7 de integração e17 testes ignorados; gates focais posteriores têm escopo próprio.",
+        "Ao salvar e fechar uma base de 11 MB, a versão 12.0.91 ficou com a tela de fechamento pendente por 45 minutos em quatro ensaios. Se isso acontecer e o programa oferecer Forçar encerramento, use esse botão, abra novamente sem base e aceite Atualizar agora quando a versão 12.0.111 estiver disponível. Recomendamos atualizar. Nos ensaios em Windows ARM64 e em x64 emulado, a 12.0.111 abriu normalmente as bases deixadas nesse estado pela 12.0.91 e manteve os cadastros, as cópias e o PDF."
+      ],
+      "publicada_em": "2026-12-14T01:23:08Z",
+      "situacao": "atual",
+      "atualizacao_automatica": true,
+      "global_pass": false
+    },
+    {
+      "plataforma": "windows-aarch64",
+      "sistema": "windows",
+      "arquitetura": "aarch64",
+      "versao": "12.0.111",
+      "build": "rc6t26loginw",
+      "fonte_produto": "cc6f502e01dee5d4117980a4001bc94522e52ec4",
+      "commit_reserva": "4af1eaad265acf779ddfa727b451c2cc19bdc21d",
+      "fonte_registrada_reserva": "cc6f502e01dee5d4117980a4001bc94522e52ec4",
+      "commit_fontes_reservadas": "4af1eaad265acf779ddfa727b451c2cc19bdc21d",
+      "source_pin": "d13add5be6fae3d229bf089355ecde24307a3cc08e16175d891347a6375b9886",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.111-Windows-ARM.exe",
+          "bytes": 261289738,
+          "sha256": "99cd05a432e9c34e54d9c3539c22d46e6127ee0f7f1c52fd68709db7b64d6adc",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.111-rc6t26/Credenciamento-12.0.111-Windows-ARM.exe"
+        }
+      ],
+      "central": {
+        "IGUAL": 87,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "88 artigos conferidos: B0 40/40, PZ-0 e C00–C46; C00 DIVERGE é o controle negativo esperado. Mesma base fictícia residente, com PDF, login frio e 10 backups. Publicação sem homologação global. NÃO INICIAR FICHAS. A modalidade Gabaritos originais (Fichas) está indisponível nestes pacotes."
+      },
+      "limites": [
+        "Instalador sem assinatura de código: o Windows pode mostrar o aviso do SmartScreen.",
+        "Versões sem atualizador exigem instalação manual inicial; o canal automático existe desde 12.0.91 no Windows.",
+        "O instalador traz o WebView2 offline na versão x86; o Windows 11 ARM já inclui o WebView2.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "No Windows, a pasta sugerida para bases novas fica nos dados locais do aplicativo, em Bases; outra pasta local pode ser informada. Bases anteriores continuam onde estão; Trazer para Documentos ainda não existe.",
+        "Disposição das janelas ainda sem conferência em telas baixas ou estreitas e nas escalas de exibição do Windows.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "NÃO INICIAR FICHAS. O acervo da modalidade Gabaritos originais (Fichas) não acompanha estes pacotes. Iniciá-la salva e fecha a base, mas deixa a Central e a saída normal do aplicativo retidas nesta execução.",
+        "Antes de atualizar, feche a base em Menu → Sair → Salvar e fechar.",
+        "Backups: recuperação com apoio técnico e Termo; não há botão de restauração nesta versão.",
+        "Telefones seguem o formato numérico da V12; texto legado com letras pode impedir edição.",
+        "Não há PASS global da suíte Rust: histórico R3 com 39 falhas de biblioteca,7 de integração e17 testes ignorados; gates focais posteriores têm escopo próprio.",
+        "Ao salvar e fechar uma base de 11 MB, a versão 12.0.91 ficou com a tela de fechamento pendente por 45 minutos em quatro ensaios. Se isso acontecer e o programa oferecer Forçar encerramento, use esse botão, abra novamente sem base e aceite Atualizar agora quando a versão 12.0.111 estiver disponível. Recomendamos atualizar. Nos ensaios em Windows ARM64 e em x64 emulado, a 12.0.111 abriu normalmente as bases deixadas nesse estado pela 12.0.91 e manteve os cadastros, as cópias e o PDF."
+      ],
+      "publicada_em": "2026-12-14T01:23:08Z",
+      "situacao": "atual",
+      "atualizacao_automatica": true,
+      "global_pass": false
+    },
+    {
+      "plataforma": "linux-aarch64",
+      "sistema": "linux",
+      "arquitetura": "aarch64",
+      "versao": "12.0.110",
+      "build": "rc6t26p8lnx",
+      "fonte_produto": "4505e0ef9edd9e8dab42e8e85fc73a8473ed9920",
+      "commit_reserva": "de0481d8c41b7ca8e1dea8a9d17f204f843bae1b",
+      "fonte_registrada_reserva": "4505e0ef9edd9e8dab42e8e85fc73a8473ed9920",
+      "commit_fontes_reservadas": "de0481d8c41b7ca8e1dea8a9d17f204f843bae1b",
+      "source_pin": "be48a45c82063f14376f6ec95f68bf030c8926ab95a5f89318c5d798ac5bacd7",
+      "arquivos": [
+        {
+          "nome": "Credenciamento-12.0.110-Linux-ARM.deb",
+          "bytes": 14799684,
+          "sha256": "0a5cf6ad27cd7ea392e6c825cffa4d1d06e0bd3e5c6d2f187c9d58a64f071748",
+          "url": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.111-rc6t26/Credenciamento-12.0.110-Linux-ARM.deb"
+        }
+      ],
+      "central": {
+        "IGUAL": 87,
+        "DIVERGE": 1,
+        "nao_testados": 0,
+        "nota": "88 artigos conferidos: B0 40/40, PZ-0 e C00–C46; C00 DIVERGE é o controle negativo esperado. Mesma base fictícia residente, com PDF, login frio e 10 backups. Publicação sem homologação global. NÃO INICIAR FICHAS. A modalidade Gabaritos originais (Fichas) está indisponível nestes pacotes."
+      },
+      "limites": [
+        "Versões sem atualizador exigem instalação manual inicial; o canal automático existe desde 12.0.93 no Linux.",
+        "Quem tem o pacote 208.12.0 (rc5t7) precisa confirmar no apt a volta para um número menor; caso não testado.",
+        "DEB 110 testado em X11 numa VM Linux ARM64. Novo AppImage não oferecido nesta publicação; seus canais continuam na versão anterior.",
+        "Posição das janelas no Wayland e aviso de Portal/Ajuda sem rede ainda sem prova física.",
+        "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
+        "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
+        "NÃO INICIAR FICHAS. O acervo da modalidade Gabaritos originais (Fichas) não acompanha estes pacotes. Iniciá-la salva e fecha a base, mas deixa a Central e a saída normal do aplicativo retidas nesta execução.",
+        "Linux ARM requer Secret Service compatível e desbloqueado; ensaios desta entrega em X11 com KeePassXC 2.7.6.",
+        "GNOME Keyring 46.1 não qualificado nesta entrega.",
+        "O DEB 12.0.110 usa o prazo de 5 segundos para confirmar o login. Autenticações mais lentas podem ficar pendentes.",
+        "Antes de atualizar, feche a base em Menu → Sair → Salvar e fechar.",
+        "Backups: recuperação com apoio técnico e Termo; não há botão de restauração nesta versão.",
+        "Telefones seguem o formato numérico da V12; texto legado com letras pode impedir edição.",
+        "Não há PASS global da suíte Rust: histórico R3 com 39 falhas de biblioteca,7 de integração e17 testes ignorados; gates focais posteriores têm escopo próprio.",
+        "A atualização do DEB 12.0.93 para 12.0.110 requer acompanhamento. Esse percurso ainda está pendente de ensaio."
+      ],
+      "publicada_em": "2026-12-14T01:23:08Z",
+      "situacao": "atual",
+      "atualizacao_automatica": true,
+      "global_pass": false
+    },
+    {
       "plataforma": "darwin-aarch64",
       "sistema": "darwin",
       "arquitetura": "aarch64",
@@ -33,7 +170,7 @@
       },
       "limites": [
         "Mac Apple Silicon; macOS11 ou posterior.",
-        "Disponibilização macOS para testar a atualização automática89→106; Windows e Linux da mesma fonte continuam em compilação e validação.",
+        "Mac 12.0.106 e Windows 12.0.111 disponíveis; Linux 12.0.110 desta entrega é DEB ARM64. Novo AppImage segue em validação, fora desta publicação.",
         "Antes de atualizar da12.0.89, feche a base em Menu → Sair → Salvar e fechar.",
         "Backups: recuperação com apoio técnico e Termo; não há botão de restauração nesta versão.",
         "Telefones seguem o formato numérico da V12; texto legado com letras pode impedir edição.",
@@ -41,7 +178,7 @@
         "Atualizador sem suporte a proxy PAC/WPAD nem a autenticação NTLM.",
         "Sem detecção específica de iCloud em Documentos.",
         "Em Uso nesta versão, a lista de versões chega depois e pode deslocar o botão Entendi; um clique pode se perder.",
-        "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
+        "Não inicie a modalidade Gabaritos originais (Fichas): o acervo não acompanha estes pacotes. Iniciá-la salva e fecha a base, mas deixa a Central e a saída normal do aplicativo retidas nesta execução."
       ],
       "publicada_em": "2026-12-07T17:20:18Z",
       "situacao": "atual",
@@ -86,7 +223,7 @@
         "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
       ],
       "publicada_em": "2026-12-04T13:52:28Z",
-      "situacao": "atual",
+      "situacao": "anterior",
       "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
       "atualizacao_automatica": true
     },
@@ -160,7 +297,7 @@
         "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
       ],
       "publicada_em": "2026-12-04T13:52:28Z",
-      "situacao": "atual",
+      "situacao": "anterior",
       "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
       "atualizacao_automatica": true
     },
@@ -198,7 +335,7 @@
         "Sem o acervo gabaritos-fichas: a modalidade de gabaritos originais da Central não está pronta."
       ],
       "publicada_em": "2026-12-04T13:52:28Z",
-      "situacao": "atual",
+      "situacao": "anterior",
       "leia_primeiro": "https://github.com/rwv8gscs8g-blip/credenciamento-v208/releases/download/v12.0.93-rc6t25/LEIA-PRIMEIRO-rc6t25.md",
       "atualizacao_automatica": true
     },
@@ -766,6 +903,12 @@
     {
       "versao": "12.0.109",
       "build": "rc6t26uflnx",
+      "sistema": "linux",
+      "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
+    },
+    {
+      "versao": "12.0.112",
+      "build": "rc6t26openerlnx",
       "sistema": "linux",
       "motivo": "Reserva sem publicação registrada; compilação iniciada, não publicada."
     }
