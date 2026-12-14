@@ -275,3 +275,11 @@ code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-si
 .vigentes .canal-diverge{color:#B42318;font-weight:700}
 .vigentes-nota{font-size:13px;color:var(--muted);margin:8px 0 0}
 @media (max-width:640px){.vigentes thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.vigentes table,.vigentes tbody,.vigentes tr,.vigentes tbody th,.vigentes td{display:block}.vigentes tr{padding:8px 0;border-top:1px solid var(--surface-alt)}.vigentes tbody th,.vigentes td{border-top:0;padding:2px 0}.vigentes td:nth-child(2)::before{content:"Última versão vigente: ";content:"Última versão vigente: " / "";color:var(--muted)}.vigentes td:nth-child(3)::before{content:"Publicada em (Brasília): ";content:"Publicada em (Brasília): " / "";color:var(--muted)}.vigentes td:nth-child(4)::before{content:"Aviso de atualização: ";content:"Aviso de atualização: " / "";color:var(--muted);font-weight:400}}
+
+/* Passo a passo de instalação (aberto, com comandos selecionáveis num clique). */
+.download-card details.passo-a-passo{margin-top:14px;padding:10px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--surface-alt);overflow-wrap:anywhere}
+.download-card details.passo-a-passo summary{font-size:1rem}
+.download-card details.passo-a-passo ol{color:var(--text);font-size:.95rem}
+.download-card details.passo-a-passo ol li{margin:.55em 0}
+.download-card .comando{display:block;margin:6px 0 4px;padding:8px 10px;border-radius:8px;background:var(--navy-950);color:#fff;font-size:13px;line-height:1.4;white-space:pre-wrap;word-break:break-all;user-select:all;-webkit-user-select:all;cursor:text}
+.download-card .passo-nota{font-size:13px;color:var(--muted);margin:8px 0 0}
